@@ -1,0 +1,31 @@
+{
+  "name": "mcp-perplexity-answer-reader",
+  "displayName": "Perplexity Answer Reader",
+  "version": "1.0.0",
+  "description": "MCP server for Perplexity Answer Reader. Ask Perplexity on your own API key and get answers with cited sources. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-perplexity-answer-reader",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "perplexity",
+    "ai search",
+    "citations",
+    "answer engine optimization",
+    "brand visibility"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "perplexity",
+    "ai search",
+    "citations",
+    "answer engine optimization",
+    "brand visibility"
+  ],
+  "mcpServers": ".mcp.json"
+}

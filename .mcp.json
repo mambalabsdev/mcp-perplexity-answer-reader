@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-perplexity-answer-reader": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-perplexity-answer-reader"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
