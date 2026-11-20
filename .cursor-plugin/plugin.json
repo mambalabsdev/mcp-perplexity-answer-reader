@@ -1,7 +1,7 @@
 {
   "name": "mcp-perplexity-answer-reader",
   "displayName": "Perplexity Answer Reader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for Perplexity Answer Reader. Ask Perplexity on your own API key and get answers with cited sources. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
