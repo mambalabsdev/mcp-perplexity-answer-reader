@@ -214,7 +214,7 @@ server.registerTool(
       "Give questions and your own Perplexity API key. Returns one row per answer with the answer text, every search result with which ones the answer cites, the cited domains, the searches Perplexity ran, and, if you name a brand, whether the answer names and cites it and at what position. With no key it writes up to 3 free check rows and asks nothing. Pay per event on Apify: 0.01 USD per completed answer, plus your Perplexity bill.",
     annotations: {
       title: "Ask Perplexity on your own key, with sources",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
