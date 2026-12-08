@@ -1,0 +1,25 @@
+{
+  "name": "mcp-perplexity-answer-reader",
+  "version": "1.0.3",
+  "description": "MCP server for Perplexity Answer Reader. Ask Perplexity on your own API key and get answers with cited sources. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-perplexity-answer-reader": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-perplexity-answer-reader"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
