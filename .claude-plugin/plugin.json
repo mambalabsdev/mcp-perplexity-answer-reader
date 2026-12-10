@@ -1,0 +1,47 @@
+{
+  "name": "mamba-perplexity-answer-reader",
+  "displayName": "Perplexity Answer Reader",
+  "version": "1.0.3",
+  "description": "MCP server for Perplexity Answer Reader. Ask Perplexity on your own API key and get answers with cited sources. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/perplexity-answer-reader",
+  "repository": "https://github.com/mambalabsdev/mcp-perplexity-answer-reader",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "perplexity",
+    "ai search",
+    "citations",
+    "answer engine optimization",
+    "brand visibility"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/perplexity-answer-reader",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-perplexity-answer-reader/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-perplexity-answer-reader": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-perplexity-answer-reader@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
