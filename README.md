@@ -20,6 +20,8 @@ An MCP server for the Mamba Labs Perplexity Answer Reader actor on Apify. Perple
 
 Give questions and your own Perplexity API key. The actor asks each question through Perplexity's Agent API with web search on and returns one row per answer: the answer text, every source Perplexity found with which ones the answer cites, the cited domains in order, and the searches it ran. Name a brand and each row also says whether the answer names it, cites its domain, and at what position. You pay Perplexity directly and this actor per completed answer.
 
+New on 2026-12-11: every row also carries `competitors_cited` and `competitor_citation_ranks_json`.
+
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
 ## Quick start
