@@ -1,7 +1,7 @@
 {
   "name": "mamba-perplexity-answer-reader",
   "displayName": "Perplexity Answer Reader",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Perplexity Answer Reader. Ask Perplexity on your own API key and get answers with cited sources. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-perplexity-answer-reader@1.0.3"
+        "@mambalabsdev/mcp-perplexity-answer-reader@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
